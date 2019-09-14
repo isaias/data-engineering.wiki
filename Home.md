@@ -24,3 +24,5 @@ Alguns exemplos de **Fluxos de dados continuos / Stream**
 * ETL em tempo real
 
 ## Já que temos Spark e Flink, qual a diferença entre eles?
+
+[Veja aqui as principais diferenças entre as engines](https://github.com/isaias/data-engineering/wiki/Diferenca-Entre-Engines)
